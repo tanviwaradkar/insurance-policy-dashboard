@@ -46,7 +46,7 @@ function Header({toggleSlider}:HeaderProps) {
                         flexGrow: 1,
                     }}
                 >
-                    {currentMenu?.label ?? 'Location Path'}
+                    {currentMenu?.label ?? 'Policy Compare'}
                 </Typography>
                 <IconButton
                     color="inherit"

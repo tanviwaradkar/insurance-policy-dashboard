@@ -3,7 +3,7 @@ import Sidebar from './components/layout/Sidebar'
 import Box from '@mui/material/Box'
 import { Routes, Route } from 'react-router-dom';
 import Dashboard from './components/pages/Dashboard';
-import Policies from './components/pages/Polices';
+import Policies from './components/pages/Policies';
 import Settings from './components/pages/Settings';
 import Compare from './components/pages/Compare';
 import Header from './components/layout/Header';
